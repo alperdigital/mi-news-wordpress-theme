@@ -1,0 +1,62 @@
+[hidden] {
+    display: none !important;
+}
+
+main.container.preview-main {
+    padding-block: 40px;
+}
+
+.preview-view {
+    scroll-margin-top: 12rem;
+}
+
+.aciklama-content p + p {
+    margin-top: 1em;
+}
+
+.nav-menu li.menu-item-has-hash a {
+    line-height: 1.15;
+}
+
+.info-content a {
+    overflow-wrap: anywhere;
+}
+
+.preview-view .post-header {
+    position: static;
+}
+
+#iletisim h2 {
+    font-size: 1.125rem;
+}
+
+@media (max-width: 768px) {
+    main.container.preview-main {
+        padding-block: 24px;
+    }
+
+    .main-navigation {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        box-shadow: none;
+        border: 0;
+    }
+
+    .preview-enhanced .main-navigation {
+        position: fixed;
+        width: min(280px, 100%);
+        height: 100dvh;
+        padding: 60px 20px 20px;
+        visibility: hidden;
+    }
+
+    .preview-enhanced .main-navigation.mobile-menu-open {
+        visibility: visible;
+    }
+
+    .nav-menu li.menu-item-has-hash a {
+        line-height: 1.35;
+    }
+}

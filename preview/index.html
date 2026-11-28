@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Memleket İsterim WordPress temasının statik önizlemesi.">
+    <title>Memleket İsterim</title>
+    <link rel="icon" type="image/svg+xml" href="__FAVICON__">
+    <style>
+__THEME_CSS__
+__PREVIEW_CSS__
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <h1><a href="#basyazi">Memleket İsterim</a></h1>
+            </div>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Menü" aria-expanded="false" aria-controls="main-navigation" hidden>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <nav class="main-navigation" id="main-navigation" aria-label="Ana menü">
+                <ul class="nav-menu">
+                    <li><a href="#basyazi">Başyazı</a></li>
+                    <li class="menu-item-has-hash"><a href="#aciklama">#EkremİmamoğlunaÖzgürlük<br>#TümSiyasiTutsaklaraÖzgürlük</a></li>
+                    <li><a href="#yazilar">Yazılar</a></li>
+                    <li><a href="#iletisim">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container preview-main">
+        <section id="basyazi" class="preview-view" aria-label="Başyazı" tabindex="-1">
+            <div class="section-content aciklama-content">
+                <p>Demokrasi, özgürlük ve adalet için mücadele eden tüm insanların sesi olmak, hak ve özgürlüklerin korunması için çalışmak temel görevimizdir. Toplumun her kesiminden gelen görüşlere açığız ve farklılıklarımızı zenginlik olarak görüyoruz.</p>
+                <p>Güncel gelişmeleri takip ederken, objektif ve tarafsız bir bakış açısıyla haberleri sunmayı hedefliyoruz. Toplumsal sorunlara duyarlı, çözüm odaklı bir yaklaşım benimsiyoruz.</p>
+                <p>Yazılarınızı, görüşlerinizi ve önerilerinizi bizimle paylaşabilirsiniz. Birlikte daha iyi bir gelecek inşa edebiliriz.</p>
+            </div>
+        </section>
+
+        <section id="aciklama" class="preview-view" aria-label="Açıklama" tabindex="-1">
+            <div class="section-content aciklama-content">
+                <p>Demokrasinin temel değerleri olan ifade özgürlüğü, düşünce özgürlüğü ve siyasi katılım hakkı, herkes için eşit ve koşulsuz olmalıdır. Siyasi görüşleri nedeniyle tutuklanan, yargılanan veya cezalandırılan hiç kimse olmamalıdır.</p>
+                <p>Ekrem İmamoğlu ve tüm siyasi tutsakların derhal serbest bırakılmasını talep ediyoruz. Adil yargılanma hakkı, savunma hakkı ve masumiyet karinesi herkes için geçerli olmalıdır.</p>
+                <p>Özgürlük, demokrasinin olmazsa olmazıdır. Siyasi görüşlerin cezalandırılması, demokrasinin temel ilkeleriyle bağdaşmaz. Tüm siyasi tutsakların özgürlüğüne kavuşması için mücadele etmeye devam edeceğiz.</p>
+            </div>
+        </section>
+
+        <section id="yazilar" class="preview-view manset-section" aria-label="Yazılar" tabindex="-1">
+            <div class="manset-filters" id="article-filters" hidden>
+                <div class="filter-group">
+                    <label for="filter-category">Kategori</label>
+                    <select class="filter-select" id="filter-category">
+                        <option value="">Tümü</option>
+                        <option value="teknoloji">Teknoloji</option>
+                        <option value="ekonomi">Ekonomi</option>
+                        <option value="spor">Spor</option>
+                    </select>
+                </div>
+            </div>
+            <div class="manset-articles">
+                <article class="manset-article" data-category="teknoloji">
+                    <h2 class="article-title"><a href="#teknoloji">Teknoloji Sektöründe Yeni Gelişmeler</a></h2>
+                    <p class="article-excerpt">Yapay zeka ve makine öğrenmesi alanında son dönemde yaşanan önemli gelişmeler. <a href="#teknoloji" class="article-read-more-inline" aria-label="Teknoloji Sektöründe Yeni Gelişmeler yazısının devamını oku">Devamını Oku</a></p>
+                    <div class="article-footer"><span class="article-author">Teknoloji</span></div>
+                </article>
+                <article class="manset-article" data-category="ekonomi">
+                    <h2 class="article-title"><a href="#ekonomi">Ekonomide Büyüme Beklentileri</a></h2>
+                    <p class="article-excerpt">Ekonomi uzmanları, önümüzdeki dönem için olumlu büyüme beklentileri açıkladı. <a href="#ekonomi" class="article-read-more-inline" aria-label="Ekonomide Büyüme Beklentileri yazısının devamını oku">Devamını Oku</a></p>
+                    <div class="article-footer"><span class="article-author">Ekonomi</span></div>
+                </article>
+                <article class="manset-article" data-category="spor">
+                    <h2 class="article-title"><a href="#spor">Spor Dünyasında Transfer Dönemi</a></h2>
+                    <p class="article-excerpt">Transfer döneminde gerçekleşen önemli transferler ve takımların yeni sezon hazırlıkları. <a href="#spor" class="article-read-more-inline" aria-label="Spor Dünyasında Transfer Dönemi yazısının devamını oku">Devamını Oku</a></p>
+                    <div class="article-footer"><span class="article-author">Spor</span></div>
+                </article>
+            </div>
+        </section>
+
+        <section id="iletisim" class="preview-view iletisim-section" aria-label="İletişim" tabindex="-1">
+            <div class="iletisim-content">
+                <div class="iletisim-info">
+                    <div class="info-item">
+                        <div class="info-icon" aria-hidden="true">📧</div>
+                        <div class="info-content">
+                            <h2>E-posta</h2>
+                            <a href="mailto:memleketisterimcom@gmail.com">memleketisterimcom@gmail.com</a>
+                            <p>Yazılarınızı ve görüşlerinizi e-posta ile gönderebilirsiniz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <article id="teknoloji" class="preview-view single-post" aria-labelledby="teknoloji-title" data-parent="yazilar" tabindex="-1">
+            <div class="post-header">
+                <h2 class="post-title" id="teknoloji-title">Teknoloji Sektöründe Yeni Gelişmeler</h2>
+                <p class="post-meta">Teknoloji</p>
+            </div>
+            <div class="post-content"><p>Yapay zeka ve makine öğrenmesi alanında son dönemde yaşanan önemli gelişmeler ve bunların sektöre etkileri. Bu gelişmeler iş dünyasını ve günlük hayatımızı nasıl şekillendiriyor?</p></div>
+            <a class="article-read-more-inline" href="#yazilar">Yazılara dön</a>
+        </article>
+
+        <article id="ekonomi" class="preview-view single-post" aria-labelledby="ekonomi-title" data-parent="yazilar" tabindex="-1">
+            <div class="post-header">
+                <h2 class="post-title" id="ekonomi-title">Ekonomide Büyüme Beklentileri</h2>
+                <p class="post-meta">Ekonomi</p>
+            </div>
+            <div class="post-content"><p>Ekonomi uzmanları, önümüzdeki dönem için olumlu büyüme beklentileri açıkladı. İhracat ve yatırımların artması bekleniyor. Bu gelişmelerin topluma etkileri neler olacak?</p></div>
+            <a class="article-read-more-inline" href="#yazilar">Yazılara dön</a>
+        </article>
+
+        <article id="spor" class="preview-view single-post" aria-labelledby="spor-title" data-parent="yazilar" tabindex="-1">
+            <div class="post-header">
+                <h2 class="post-title" id="spor-title">Spor Dünyasında Transfer Dönemi</h2>
+                <p class="post-meta">Spor</p>
+            </div>
+            <div class="post-content"><p>Transfer döneminde gerçekleşen önemli transferler ve takımların yeni sezon hazırlıkları hakkında detaylar. Hangi oyuncular hangi takımlara transfer oldu?</p></div>
+            <a class="article-read-more-inline" href="#yazilar">Yazılara dön</a>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info"><p>Memleket İsterim · Örnek içerikli tema önizlemesi</p></div>
+            <ul class="footer-menu"><li><a href="https://github.com/duayenalper/mi-news-wordpress-theme">Tema kaynak kodu</a></li></ul>
+        </div>
+    </footer>
+    <script>
+__PREVIEW_JS__
+    </script>
+</body>
+</html>
