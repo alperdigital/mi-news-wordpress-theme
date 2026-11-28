@@ -39,9 +39,9 @@ chmod 755 inc assets templates amp
 ```css
 /*
 Theme Name: MI Theme
-Theme URI: https://github.com/alperdigital/mi-news-wordpress-theme
-Author: Alperdigital
-Author URI: https://github.com/alperdigital
+Theme URI: https://github.com/duayenalper/mi-news-wordpress-theme
+Author: DuayenAlper
+Author URI: https://github.com/duayenalper
 Description: A custom WordPress theme inspired by Cumhuriyet.com.tr
 Version: 1.0
 Requires at least: 5.0
