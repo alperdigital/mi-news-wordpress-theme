@@ -6,7 +6,7 @@ Memleket İsterim için geliştirilen WordPress teması.
 
 [Temayı tarayıcıda aç](https://duayenalper.github.io/mi-news-wordpress-theme/)
 
-Önizleme, temanın `style.css` dosyasını ve `inc/demo-import.php` içindeki örnek içerikleri kullanır. Başyazı, açıklama, yazı listesi, yazı ayrıntıları ve iletişim bölümlerini WordPress kurulumu olmadan açabilirsiniz. Kategori filtresi tarayıcıda çalışır. İletişim bağlantısı e-posta uygulamanızı açar.
+Önizleme, temanın `style.css` dosyasını ve Lorem Ipsum örnek içeriklerini kullanır. Başyazı, açıklama, yazı listesi, yazı ayrıntıları ve iletişim bölümlerini WordPress kurulumu olmadan açabilirsiniz. Kategori filtresi tarayıcıda çalışır. İletişim bölümünde örnek bir e-posta adresi gösterilir.
 
 Yerel önizlemeyi oluşturmak için Node.js ile depo kökünden şu komutu çalıştırın.
 
