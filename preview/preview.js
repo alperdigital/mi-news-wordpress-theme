@@ -1,6 +1,7 @@
 const views = new Map(
     Array.from(document.querySelectorAll('.preview-view'), (view) => [view.id, view])
 );
+const siteTitle = document.title;
 const menu = document.querySelector('#main-navigation');
 const menuButton = document.querySelector('#mobile-menu-toggle');
 const menuLinks = menu.querySelectorAll('a');
@@ -32,7 +33,7 @@ function showView(moveFocus) {
     }
 
     const title = current.querySelector('.post-title')?.textContent ?? current.getAttribute('aria-label');
-    document.title = current.id === 'basyazi' ? 'Memleket İsterim' : title + ' | Memleket İsterim';
+    document.title = current.id === 'basyazi' ? siteTitle : title + ' | ' + siteTitle;
     setMenuOpen(false);
     if (moveFocus) current.focus({ preventScroll: true });
     window.scrollTo(0, 0);
